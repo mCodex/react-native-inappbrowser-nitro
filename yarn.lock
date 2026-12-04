@@ -2114,65 +2114,65 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-clean@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-clean@npm:20.2.0"
+"@react-native-community/cli-clean@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-clean@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     execa: "npm:^5.0.0"
     fast-glob: "npm:^3.3.2"
     picocolors: "npm:^1.1.1"
-  checksum: 10c0/217c0a17e69892d6042840a66bf179dfbb3b6b4dcf6e1f0401574e7eedbcb31c4ed92f6b052cf0ffe6ce6963b5af3d68bfba6a699c9837fe7a744a45a05dd622
+  checksum: 10c0/ad75d99fcc845fe0e83246562e4ed189893042530b19ed71f160e7baa4dc0be4adac04e5c15e7bf52ffef09809309053b4bb5e05b6ef0a24497cd50aa5be6c3f
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-config-android@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-config-android@npm:20.2.0"
+"@react-native-community/cli-config-android@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-config-android@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     fast-glob: "npm:^3.3.2"
     fast-xml-parser: "npm:^5.3.6"
     picocolors: "npm:^1.1.1"
-  checksum: 10c0/86dbdaf9a038a8e9f0a2a1f149e2f68eaa15379ad4119b3b4278d590f301a2e9314d2c449921abbfcd7fa174e5fb62d0f6971e4f40c285b49abc787d62cbf0ba
+  checksum: 10c0/ada768323469607917678d2aac23aa80cca7e13aded77beacfde248d0744e3e3f87831062d0e2fb66f955db1060bdb81d555f76e899cc456887e7506fc830285
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-config-apple@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-config-apple@npm:20.2.0"
+"@react-native-community/cli-config-apple@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-config-apple@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     execa: "npm:^5.0.0"
     fast-glob: "npm:^3.3.2"
     picocolors: "npm:^1.1.1"
-  checksum: 10c0/193b3c55cb824e4ea86bdac596dfc1d13f8c9be894ba4b2770242e012ea7eb1f9dc56b232341ec988f7c5a3acbe24f3ec138c61769bd01e07e6cd14b8ef0b095
+  checksum: 10c0/5d0c4bef2c7e7554381078f456ee53417460e46aa24da07dc85adfa0c58009c70819adf2ecfc97a5afe09d568a4f2c4314a3009a5378f48a00108a8362f618ed
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-config@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-config@npm:20.2.0"
+"@react-native-community/cli-config@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-config@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     cosmiconfig: "npm:^9.0.0"
     deepmerge: "npm:^4.3.0"
     fast-glob: "npm:^3.3.2"
     joi: "npm:^17.2.1"
     picocolors: "npm:^1.1.1"
-  checksum: 10c0/bba382952b4ece338746ee8a5e415e67f438d5fb89ef89bd9b7146f564d9e438643a97b8ba5d36461af3a2b036a33a9d168605ecb2f42db4503fb4c7eb650dd8
+  checksum: 10c0/1be95beea0cc6251ca6c635cd37ccb773af076139524abaa00d3a1ee78b3b146e6e986cb79a1cf0a2ef5df2982f1464d9c29ed981d7327a46b4b790ea76334ef
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-doctor@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-doctor@npm:20.2.0"
+"@react-native-community/cli-doctor@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-doctor@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-config": "npm:20.2.0"
-    "@react-native-community/cli-platform-android": "npm:20.2.0"
-    "@react-native-community/cli-platform-apple": "npm:20.2.0"
-    "@react-native-community/cli-platform-ios": "npm:20.2.0"
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-config": "npm:21.1.0"
+    "@react-native-community/cli-platform-android": "npm:21.1.0"
+    "@react-native-community/cli-platform-apple": "npm:21.1.0"
+    "@react-native-community/cli-platform-ios": "npm:21.1.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     command-exists: "npm:^1.2.8"
     deepmerge: "npm:^4.3.0"
     envinfo: "npm:^7.13.0"
@@ -2183,50 +2183,50 @@ __metadata:
     semver: "npm:^7.5.2"
     wcwidth: "npm:^1.0.1"
     yaml: "npm:^2.2.1"
-  checksum: 10c0/159e20b869ae7bc568f07f6d8c2e9a0559883a3f12b2f1ad5e5cc3c92e6138593d09a84dd894eeff3b2590cd8e8e9f1628c76e4ba0616afa61b4eb8827cfde40
+  checksum: 10c0/ebf2df8d643a404262d00ba8aaf082a1c761b3b142a6eca872c7a46097e6194b18ebab71c12066899064b8cdb8f8f7e26015e97539bb3caff33e0ff0e979c438
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-platform-android@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-platform-android@npm:20.2.0"
+"@react-native-community/cli-platform-android@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-platform-android@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-config-android": "npm:20.2.0"
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-config-android": "npm:21.1.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     execa: "npm:^5.0.0"
     logkitty: "npm:^0.7.1"
     picocolors: "npm:^1.1.1"
-  checksum: 10c0/dd586892129b54ab6cd89fbfe9759ae00f93b89b802f50f178679186e50a99d2ad7642a6ea30c16df72a36452cf95b4abcaac473f97dc65a93d6b0cb1b3af247
+  checksum: 10c0/4324699c982c256bd6340210fd92998b9d8dcb720e7ab8bb70e5f3c11613b8c9380859e9bb7e69a90f3cf85cf837e01e3671f202c1ce7672281a7fc980b2566a
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-platform-apple@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-platform-apple@npm:20.2.0"
+"@react-native-community/cli-platform-apple@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-platform-apple@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-config-apple": "npm:20.2.0"
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-config-apple": "npm:21.1.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     execa: "npm:^5.0.0"
     fast-xml-parser: "npm:^5.3.6"
     picocolors: "npm:^1.1.1"
-  checksum: 10c0/17c6ec29865a4bdbd31f9547c5857ed5cbed4fb5e2ef6a083e6915c684810006f0297ac36a35228736bdda108ece3a2269833dcbc487e39ef9054c28d3b9d1a8
+  checksum: 10c0/eedb83be15c238a7e983a057ca83ff1835863fb98ab3e8785713e32e002b94380bc903ca7c4ddc1e4ab273c320082b07d0e5fb915a9711d2176800aa2835cef8
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-platform-ios@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-platform-ios@npm:20.2.0"
+"@react-native-community/cli-platform-ios@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-platform-ios@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-platform-apple": "npm:20.2.0"
-  checksum: 10c0/d78149cfee7c32c9c9048a8c06c5e8a06fd6259046d5ee95f1993c8d343afa463afac92edba3c9f109ff8a6deb6e8a4bc5fef5eb6c22ba9aed3fef4b1ee20eb6
+    "@react-native-community/cli-platform-apple": "npm:21.1.0"
+  checksum: 10c0/7b598c55a2825b3b0bfcc30a21e8bbecfa57ad4fb6e383bc71b73176841c452df5e590fedd543422edaed8e60adc23dbe6c68d9f931bea9f52ab008a6fa5f882
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-server-api@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-server-api@npm:20.2.0"
+"@react-native-community/cli-server-api@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-server-api@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-tools": "npm:20.2.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
     body-parser: "npm:^2.2.2"
     compression: "npm:^1.7.1"
     connect: "npm:^3.6.5"
@@ -2236,13 +2236,13 @@ __metadata:
     pretty-format: "npm:^29.7.0"
     serve-static: "npm:^1.13.1"
     ws: "npm:^6.2.3"
-  checksum: 10c0/c17d8580faf7aa5758e51fbd7bb57325dfb242cc5a26e98658fedb675f26801c4233c43e1e7aefc04da0afbf5188a9ccb6a69b48cc3cb96588b73573b1e355e0
+  checksum: 10c0/243bfdc45303daa04db3f43227cbd06272294ea5217b6a7dbce88537a691198eba9ee35be288b21c8600adf4e561fcb733161f053f2c75a20e7fe2af7dab4dd5
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-tools@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-tools@npm:20.2.0"
+"@react-native-community/cli-tools@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-tools@npm:21.1.0"
   dependencies:
     "@vscode/sudo-prompt": "npm:^9.0.0"
     appdirsjs: "npm:^1.2.4"
@@ -2254,29 +2254,31 @@ __metadata:
     picocolors: "npm:^1.1.1"
     prompts: "npm:^2.4.2"
     semver: "npm:^7.5.2"
-  checksum: 10c0/3c5056b6d6a7a967e44b55715c13b2a8de57c58cd1034eaa0cffacf99dc68cb2a903417ed2fe00d36bc8c9c25daa87d5aa874104cc0f7766a41c155af3662296
+  checksum: 10c0/d463e4b11e274e6bf904fda1192a3166174c90e585109851b5a710c6739b23fcb23c4bbd91c9938c3a1c853ceadf8650273366fd5fae4465c93f2c3857e6fb17
   languageName: node
   linkType: hard
 
-"@react-native-community/cli-types@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli-types@npm:20.2.0"
+"@react-native-community/cli-types@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli-types@npm:21.1.0"
   dependencies:
     joi: "npm:^17.2.1"
-  checksum: 10c0/8070361fa078b1d26b0a38238fe13616d5b21e298f544f0929f77c3539dcce93dfb23553662be906c6cfe2a750d3707b6b52bd3724c03eb454fbbd419aec80da
+  checksum: 10c0/266a2dea2ed695687434bb127660cdcc2403e510e7ccd6f98b383f76b291aacdf4a34826c71f07670c2adf752a0c4cd81aa007350320a65f65fd9ed2718b0b70
   languageName: node
   linkType: hard
 
-"@react-native-community/cli@npm:20.2.0":
-  version: 20.2.0
-  resolution: "@react-native-community/cli@npm:20.2.0"
+"@react-native-community/cli@npm:21.1.0":
+  version: 21.1.0
+  resolution: "@react-native-community/cli@npm:21.1.0"
   dependencies:
-    "@react-native-community/cli-clean": "npm:20.2.0"
-    "@react-native-community/cli-config": "npm:20.2.0"
-    "@react-native-community/cli-doctor": "npm:20.2.0"
-    "@react-native-community/cli-server-api": "npm:20.2.0"
-    "@react-native-community/cli-tools": "npm:20.2.0"
-    "@react-native-community/cli-types": "npm:20.2.0"
+    "@react-native-community/cli-clean": "npm:21.1.0"
+    "@react-native-community/cli-config": "npm:21.1.0"
+    "@react-native-community/cli-doctor": "npm:21.1.0"
+    "@react-native-community/cli-platform-android": "npm:21.1.0"
+    "@react-native-community/cli-platform-ios": "npm:21.1.0"
+    "@react-native-community/cli-server-api": "npm:21.1.0"
+    "@react-native-community/cli-tools": "npm:21.1.0"
+    "@react-native-community/cli-types": "npm:21.1.0"
     commander: "npm:^9.4.1"
     deepmerge: "npm:^4.3.0"
     execa: "npm:^5.0.0"
@@ -2288,7 +2290,7 @@ __metadata:
     semver: "npm:^7.5.2"
   bin:
     rnc-cli: build/bin.js
-  checksum: 10c0/652e0bf9c746cef9b3126ebcf46a4a537fa98b9c67e4b8a1be2ec428197fe8aecb97a3c106e61faa7abdd04ad1860396ae3b48da7fc5373ed153516c6668bc74
+  checksum: 10c0/11ed600aff792767d91da0dac0a698ad793a11ee3d3a624c5a2bcda21d436dba90e46858b524cb2adaad51726af8de005e1fc3c5024c932a1656378aaf62d211
   languageName: node
   linkType: hard
 
@@ -6530,9 +6532,9 @@ __metadata:
     "@babel/core": "npm:7.x"
     "@babel/preset-env": "npm:7.x"
     "@babel/runtime": "npm:7.x"
-    "@react-native-community/cli": "npm:20.2.0"
-    "@react-native-community/cli-platform-android": "npm:20.2.0"
-    "@react-native-community/cli-platform-ios": "npm:20.2.0"
+    "@react-native-community/cli": "npm:21.1.0"
+    "@react-native-community/cli-platform-android": "npm:21.1.0"
+    "@react-native-community/cli-platform-ios": "npm:21.1.0"
     "@react-native/babel-preset": "npm:0.88.1"
     "@react-native/metro-config": "npm:0.88.1"
     "@react-native/new-app-screen": "npm:0.88.1"
