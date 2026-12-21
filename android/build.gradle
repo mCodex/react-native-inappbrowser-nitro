@@ -145,7 +145,7 @@ dependencies {
   implementation project(":react-native-nitro-modules")
 
   implementation "androidx.browser:browser:1.10.0"
-  implementation "androidx.core:core:1.18.0"
+  implementation "androidx.core:core:1.20.0"
   implementation "androidx.core:core-ktx:1.18.0"
   testImplementation "junit:junit:4.13.2"
   testImplementation "org.robolectric:robolectric:4.15.1"
